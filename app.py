@@ -1,4 +1,5 @@
 """Inspection map dashboard. Run with: streamlit run app.py"""
+import html
 import json
 import sys
 from pathlib import Path
@@ -18,12 +19,21 @@ REGIONS = ROOT / "assets" / "regions.geojson"
 TITLE = "Puerto Rico Environmental Health Department Equipment Inspections"
 SUBTITLE = "Inspection locations by health region · REDCap → Python ETL → PostGIS"
 REGION_COLORS = ["#7a1f2b", "#8a8f98", "#a0522d", "#2f5d8a", "#b59b7a", "#6b7a4b", "#6d4c6f", "#3d7a78"]
-TYPE_COLORS = {
-    "CDT / Clínica": "#00e5ff", "Centro de Radiología": "#ffd600", "Ciencias Forenses": "#ff1744",
-    "Correccional": "#ff9100", "Dental": "#76ff03", "Educativa": "#d500f9", "Hospital": "#ff4081",
-    "Industrial": "#eeeeee", "Oficina Privada": "#2979ff", "Puertos": "#1de9b6",
-    "Radioterapia": "#ffab91", "Veterinaria": "#b388ff", "Unknown": "#9e9e9e",
-}
+TYPE_PALETTE = ["#4FD1C5", "#63B3ED", "#F6AD55", "#FC8181", "#B794F4"]
+OTHER, OTHER_COLOR = "Other", "#A0AEC0"
+BACKGROUND = "#0b0e14"
+STYLE = """
+<style>
+.block-container {padding-top: 3rem; padding-bottom: 2rem;}
+h1.title {font-size: 1.5rem; font-weight: 600; padding: 0;}
+h3 {font-size: 1.05rem; font-weight: 600;}
+[data-testid="stMetricLabel"] * {white-space: normal; overflow: visible; text-overflow: clip;}
+.legend {display: flex; flex-wrap: wrap; gap: .35rem 1rem; align-items: center; font-size: .8rem; opacity: .85;}
+.legend b {font-weight: 600; min-width: 6.5rem;}
+.legend i {display: inline-block; width: .65rem; height: .65rem; margin-right: .35rem;}
+.legend i.dot {border-radius: 50%; border: 1px solid rgba(255,255,255,.8);}
+</style>
+"""
 
 
 def rgb(color, alpha=255):
@@ -51,21 +61,43 @@ def load_data(use_sample):
     points["lon"] = points.geometry.x
     points["lat"] = points.geometry.y
     points["date_label"] = points["inspection_date"].astype(str).str[:10]
-    points["color"] = [rgb(TYPE_COLORS.get(t, TYPE_COLORS["Unknown"])) for t in points["facility_type"]]
+    # The five most common types keep their own color in every view; the rest are grouped.
+    top = points["facility_type"].value_counts().index[: len(TYPE_PALETTE)]
+    groups = dict(zip(top, TYPE_PALETTE))
+    points["group"] = points["facility_type"].where(points["facility_type"].isin(top), OTHER)
+    if (points["group"] == OTHER).any():
+        groups[OTHER] = OTHER_COLOR
+    points["color"] = [rgb(groups[g], 230) for g in points["group"]]
 
     names = sorted(towns["RegionSalu"].unique())
-    fills = {name: rgb(REGION_COLORS[i % len(REGION_COLORS)], 170) for i, name in enumerate(names)}
+    region_colors = {name: REGION_COLORS[i % len(REGION_COLORS)] for i, name in enumerate(names)}
     shapes = json.loads(towns.to_json())
     for feature in shapes["features"]:
-        feature["properties"]["fill"] = fills[feature["properties"]["RegionSalu"]]
-    return points.drop(columns="geometry"), shapes
+        feature["properties"]["fill"] = rgb(region_colors[feature["properties"]["RegionSalu"]], 89)  # 35%
+
+    # Dissolve municipalities into region outlines; the small buffer closes slivers left by simplification.
+    projected = towns[["RegionSalu", "geometry"]].to_crs("EPSG:32161")
+    projected["geometry"] = projected.buffer(60)
+    regions = projected.dissolve("RegionSalu")
+    regions["geometry"] = regions.buffer(-60)
+    outlines = json.loads(regions.to_crs("EPSG:4326").to_json())
+    return points.drop(columns="geometry"), shapes, outlines, groups, region_colors
+
+
+def legend(title, colors, dot=False):
+    shape = ' class="dot"' if dot else ""
+    items = "".join(
+        f'<span><i{shape} style="background:{color}"></i>{html.escape(name)}</span>' for name, color in colors.items()
+    )
+    return f'<div class="legend"><b>{title}</b>{items}</div>'
 
 
 st.set_page_config(page_title=TITLE, page_icon=":material/map:", layout="wide")
 use_sample = not INSPECTIONS.exists()
-data, shapes = load_data(use_sample)
+data, shapes, outlines, groups, region_colors = load_data(use_sample)
 
-st.title(TITLE)
+st.html(STYLE)
+st.html(f'<h1 class="title">{TITLE}</h1>')
 st.caption(SUBTITLE)
 if use_sample:
     st.warning("Showing synthetic sample data. These are not real inspections.", icon=":material/science:")
@@ -96,9 +128,18 @@ layers = [
         "GeoJsonLayer",
         data=shapes,
         get_fill_color="properties.fill",
-        get_line_color=[255, 255, 255, 190],
-        line_width_min_pixels=0.7,
-        get_line_width=20,
+        get_line_color=[255, 255, 255, 51],  # 20%
+        line_width_units=pdk.types.String("pixels"),
+        get_line_width=1,
+        pickable=False,
+    ),
+    pdk.Layer(
+        "GeoJsonLayer",
+        data=outlines,
+        filled=False,
+        get_line_color=[255, 255, 255, 153],  # 60%
+        line_width_units=pdk.types.String("pixels"),
+        get_line_width=1.5,
         pickable=False,
     ),
     pdk.Layer(
@@ -106,47 +147,59 @@ layers = [
         data=shown[["lon", "lat", "color", "facility_type", "date_label", "address", "inspector"]],
         get_position=["lon", "lat"],
         get_fill_color="color",
-        get_line_color=[255, 255, 255],
+        get_line_color=[255, 255, 255, 204],  # 80%
         stroked=True,
-        line_width_min_pixels=1.2,
-        get_radius=700,
-        radius_min_pixels=4,
-        radius_max_pixels=10,
+        line_width_units=pdk.types.String("pixels"),
+        get_line_width=1,
+        radius_units=pdk.types.String("pixels"),
+        get_radius=4,
         pickable=True,
     ),
 ]
 st.pydeck_chart(
     pdk.Deck(
         layers=layers,
-        initial_view_state=pdk.ViewState(latitude=18.22, longitude=-66.43, zoom=8.3),
+        initial_view_state=pdk.ViewState(latitude=18.22, longitude=-66.43, zoom=8.1),
         map_style=pdk.map_styles.CARTO_DARK,
         tooltip={"text": "{facility_type}\nInspected: {date_label}\n{address}\n{inspector}"},
     ),
     height=520,
 )
 
-types = shown["facility_type"].value_counts().rename_axis("type").reset_index(name="count")
-regions = shown["region"].value_counts().rename_axis("region").reset_index(name="count")
-left, right = st.columns(2)
+st.html(legend("Facility type", groups, dot=True) + legend("Health region", region_colors))
+
+types = shown["group"].value_counts().reindex(list(groups), fill_value=0)
+types = types.rename_axis("type").reset_index(name="count")
+types["order"] = range(len(types))
+regions = shown["region"].value_counts().rename_axis("region").reset_index(name="count")  # largest first
+
+left, right = st.columns(2, gap="large")
 with left:
     st.subheader("Facility types")
-    st.altair_chart(
-        alt.Chart(types).mark_arc(innerRadius=70, stroke="#0b0e14", strokeWidth=2).encode(
-            theta="count:Q",
-            color=alt.Color(
-                "type:N", title=None,
-                scale=alt.Scale(domain=list(TYPE_COLORS), range=list(TYPE_COLORS.values())),
-                legend=alt.Legend(values=types["type"].tolist()),
-            ),
-            tooltip=[alt.Tooltip("type:N", title="Type"), alt.Tooltip("count:Q", title="Inspections")],
-        ).properties(height=340)
+    ring = alt.Chart(types).mark_arc(innerRadius=108, outerRadius=124, stroke=BACKGROUND, strokeWidth=2).encode(
+        theta=alt.Theta("count:Q", stack=True),
+        order="order:Q",
+        color=alt.Color(
+            "type:N", legend=None, scale=alt.Scale(domain=list(groups), range=list(groups.values()))
+        ),
+        tooltip=[alt.Tooltip("type:N", title="Type"), alt.Tooltip("count:Q", title="Inspections")],
     )
+    center = alt.Chart(alt.Data(values=[{"total": f"{len(shown):,}", "label": "inspections"}]))
+    total = center.mark_text(fontSize=34, fontWeight=600, color="#f2f5f9", dy=-6).encode(text="total:N")
+    caption = center.mark_text(fontSize=12, color="#a0aec0", dy=20).encode(text="label:N")
+    st.altair_chart((ring + total + caption).properties(height=300))
 with right:
     st.subheader("Inspections by region")
-    st.altair_chart(
-        alt.Chart(regions).mark_bar(color="#00c2ff", cornerRadiusEnd=4).encode(
-            x=alt.X("count:Q", title="Inspections"),
-            y=alt.Y("region:N", sort="-x", title=None),
-            tooltip=[alt.Tooltip("region:N", title="Region"), alt.Tooltip("count:Q", title="Inspections")],
-        ).properties(height=340)
+    base = alt.Chart(regions).encode(
+        x=alt.X("count:Q", axis=None, scale=alt.Scale(domainMin=0, domainMax=int(regions["count"].max() * 1.12) + 1)),
+        y=alt.Y("region:N", sort=regions["region"].tolist(), title=None, axis=alt.Axis(domain=False, ticks=False, grid=False)),
+        tooltip=[alt.Tooltip("region:N", title="Region"), alt.Tooltip("count:Q", title="Inspections")],
     )
+    bars = base.mark_bar(cornerRadiusEnd=3).encode(
+        color=alt.Color(
+            "region:N", legend=None,
+            scale=alt.Scale(domain=list(region_colors), range=list(region_colors.values())),
+        )
+    )
+    values = base.mark_text(align="left", dx=6, color="#f2f5f9").encode(text=alt.Text("count:Q", format=","))
+    st.altair_chart((bars + values).properties(height=300).configure_view(stroke=None))
