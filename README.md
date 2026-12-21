@@ -8,9 +8,7 @@ A small, self-contained rebuild of a pipeline that turns facility inspection rec
 
 ## Original architecture
 
-![Original architecture](docs/architecture.png)
-
-*`docs/architecture.png` is a placeholder until the diagram is added.*
+![Original architecture](docs/architecture-drawio.png)
 
 1. **REDCap API**: inspection forms were collected in REDCap and exported as a report.
 2. **Python**: scripts pulled the report and prepared the coordinates.

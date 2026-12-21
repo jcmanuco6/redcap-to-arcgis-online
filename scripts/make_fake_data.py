@@ -22,6 +22,11 @@ TOWNS = [
     ("Fajardo", "05", 18.33, -65.65), ("Mayagüez", "06", 18.20, -67.14),
     ("Ponce", "07", 18.01, -66.61), ("San Juan", "08", 18.43, -66.07),
 ]
+# Inland rectangles as (south, north, west, east): every point in them is on the main island.
+AREAS = [
+    (18.05, 18.38, -67.10, -65.90),  # west and centre
+    (18.22, 18.35, -65.90, -65.68),  # east, towards Fajardo
+]
 # (lat, lon) values that the pipeline must reject
 BAD_COORDINATES = [
     ("", ""), ("", "-66.50000"), ("18.20000", ""), ("N/A", "N/A"), ("18,20000", "-66,50000"),
@@ -35,9 +40,10 @@ def make_rows(seed=42):
     bad = dict(zip(rng.sample(range(ROWS), len(BAD_COORDINATES)), BAD_COORDINATES))
     rows = []
     for i in range(ROWS):
-        # Inland rectangle: every point in it is on the main island.
-        lat = rng.uniform(18.05, 18.38)
-        lon = rng.uniform(-67.10, -65.90)
+        # Pick a rectangle in proportion to its size, so points spread evenly.
+        south, north, west, east = rng.choices(AREAS, [(n - s) * (e - w) for s, n, w, e in AREAS])[0]
+        lat = rng.uniform(south, north)
+        lon = rng.uniform(west, east)
         town, region, _, _ = min(TOWNS, key=lambda t: (t[2] - lat) ** 2 + (t[3] - lon) ** 2)
         code = rng.choice(list(FACILITY_KINDS))
         lat_text, lon_text = bad.get(i, (f"{lat:.5f}", f"{lon:.5f}"))
