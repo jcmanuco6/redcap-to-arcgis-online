@@ -62,10 +62,13 @@ def inspector_labels(report, other_path, fields):
     return [labels.get(n, NOT_RECORDED) for n in names]
 
 
-def clean_address(address, facility_name):
-    """Remove the facility's own name if it was typed into the address."""
-    if len(facility_name) > 4:
-        address = re.sub(re.escape(facility_name), "", address, flags=re.IGNORECASE)
+def clean_address(address, own_name, all_names):
+    """Remove facility names that were typed into the address."""
+    # Longer names first. Very short names of other facilities are skipped: they match ordinary words.
+    names = sorted({n for n in all_names if len(n) > 10} | ({own_name} if len(own_name) > 4 else set()),
+                   key=len, reverse=True)
+    for name in names:
+        address = re.sub(re.escape(name), "", address, flags=re.IGNORECASE)
     return re.sub(r"\s+", " ", address).strip(" ,;-") or NOT_RECORDED
 
 
@@ -77,11 +80,12 @@ def prepare_inspections(path, other_path):
     lon = pd.to_numeric(report[fields["longitude"]], errors="coerce")
     valid = lat.between(*LAT_RANGE) & lon.between(*LON_RANGE)
 
+    facility_names = text(report[fields["facility_name"]])
     # Only these four columns are ever written.
     out = pd.DataFrame({
         "address": [
-            clean_address(a, n)
-            for a, n in zip(text(report[fields["address"]]), text(report[fields["facility_name"]]))
+            clean_address(a, n, facility_names)
+            for a, n in zip(text(report[fields["address"]]), facility_names)
         ],
         "facility_type": text(report[fields["facility_type"]]).map(types).fillna("Unknown"),
         "inspection_date": date_text(report[fields["inspection_date"]]),
