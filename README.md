@@ -40,9 +40,10 @@ Either of two conda environments:
 
 ## This rebuild
 
-This repository is a small rebuild of the facility inspection pipeline, written to be shared. It contains
-no original code, credentials or records: it runs on synthetic data, reads secrets and source field names
-from untracked files, and replaces the web layer with a Streamlit and pydeck dashboard.
+This repository is a small rebuild of the facility inspection pipeline. It contains no original code or
+credentials: it reads secrets and source field names from untracked files, and replaces the web layer with a
+Streamlit and pydeck dashboard. The dashboard shows **real inspection data**, reduced as described below. The
+command line pipeline can still be tried on synthetic data.
 
 | Original | Rebuild |
 |---|---|
@@ -51,33 +52,58 @@ from untracked files, and replaces the web layer with a Streamlit and pydeck das
 | Shapefile as the intermediate file | GeoPackage, which keeps full column names |
 | `shp2pgsql` piped into `psql` | `geopandas.to_postgis`, replacing the table on each run |
 | Type names repeated in SQL | One file, `config/facility_types.yaml` |
-| No offline mode | `--sample` runs on synthetic data |
+| No offline mode | `--sample` runs the pipeline on synthetic data |
 | Web layer published from ArcGIS Pro | Streamlit and pydeck dashboard (`app.py`) |
 
-## Run it with the sample data
+## Dashboard data
+
+`data/inspections.geojson` holds real records from a 2024 export of the machine type inspection report,
+520 points after dropping 3 with bad coordinates. `scripts/prepare_public_data.py` keeps only:
+
+- the address,
+- the facility type,
+- the inspection date,
+- an anonymous inspector label (`Inspector #1`, `#2`, ...), numbered in random order.
+
+Facility names and all other columns are dropped. The report has no inspector column, so inspectors are
+matched by registry number from the facility inspection export; unmatched rows show `Not recorded`.
+Municipality boundaries and health regions are in `data/regions.geojson`.
+
+## Run the dashboard
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python src/pipeline.py --sample    # writes outputs/inspections.gpkg
 streamlit run app.py
 ```
 
-The sample has 300 rows. Ten have missing or bad coordinates on purpose, so 290 reach the map. The
-dashboard runs the pipeline itself if the GeoPackage is missing. To regenerate the sample, run
-`python scripts/make_fake_data.py`, then run the pipeline again.
+To rebuild the data, copy `config/public_fields.example.yaml` to `config/public_fields.yaml`, fill it in and run:
+
+```bash
+python scripts/prepare_public_data.py REPORT.shp --inspectors FACILITY.shp --regions MUNICIPIOS.shp
+```
+
+## Run the pipeline with the sample data
+
+```bash
+python src/pipeline.py --sample    # writes outputs/inspections.gpkg
+```
+
+The sample has 300 synthetic rows. Ten have missing or bad coordinates on purpose, so 290 are written. To
+regenerate it, run `python scripts/make_fake_data.py`.
 
 To run against your own REDCap project, copy `.env.example` to `.env` and
 `config/field_map.example.yaml` to `config/field_map.yaml`, fill both in, and run `python src/pipeline.py`.
 
 ## Limitations
 
-- **All data is synthetic.** Facility names, inspectors, registry numbers, addresses, dates and
-  coordinates are generated. Municipality names are real places, assigned to made-up points.
+- **The dashboard data is real.** Addresses and coordinates identify real facilities, and some addresses may
+  name a person. Do not make this repository or a deployment of it public without authorisation from the
+  owner of the data.
+- **The sample data for the pipeline is synthetic.**
 - **The live REDCap export is untested** in this rebuild.
 - **The PostGIS load is untested** in this rebuild. It runs only when `DATABASE_URL` is set, needs the
   PostGIS extension, and **replaces** the `facility_inspections` table, including with `--sample`.
 - **Nothing is published to ArcGIS Online.**
-- Only the facility inspection pipeline is rebuilt. Region codes are not translated to names.
-- Do not deploy the dashboard publicly with real records.
+- The dashboard is a snapshot; it does not refresh from REDCap.

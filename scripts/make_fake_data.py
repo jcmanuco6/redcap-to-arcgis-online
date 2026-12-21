@@ -13,7 +13,8 @@ COLUMNS = [
 # code -> name used inside made-up facility names
 FACILITY_KINDS = {
     1: "Clinic", 2: "Imaging Center", 3: "Private Office", 4: "Correctional Unit",
-    5: "Dental Office", 6: "School", 7: "Hospital", 8: "Plant", 11: "Forensic Lab", 12: "Port",
+    5: "Dental Office", 6: "School", 7: "Hospital", 8: "Plant", 9: "Forensic Lab", 10: "Port",
+    11: "Radiotherapy Center", 12: "Veterinary Clinic",
 }
 # (municipality, region code, approximate lat, approximate lon)
 TOWNS = [

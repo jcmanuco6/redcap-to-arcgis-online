@@ -7,5 +7,7 @@ PyCap
 sqlalchemy>=2
 geoalchemy2
 psycopg2-binary
-streamlit>=1.36
+streamlit>=1.42
 pydeck
+altair
+pyogrio

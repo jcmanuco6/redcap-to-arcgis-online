@@ -1,0 +1,10 @@
+# Copy to config/public_fields.yaml (ignored by git) and enter your shapefile's column names.
+latitude: your_latitude_column
+longitude: your_longitude_column
+address: your_address_column
+facility_name: your_facility_name_column  # read only to scrub it from addresses, never written
+facility_type: your_facility_type_column
+inspection_date: your_inspection_date_column
+registry_number: your_registry_number_column  # join key for --inspectors, never written
+inspector: your_inspector_column
+exclude_inspectors: []  # accounts to report as "Not recorded"
