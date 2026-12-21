@@ -1,0 +1,14 @@
+# Copy to config/field_map.yaml (ignored by git) and replace the left-hand side
+# with the field names your REDCap report exports.
+your_inspector_field: inspector
+your_facility_type_field: facility_type_code
+your_inspection_date_field: inspection_date
+your_registry_number_field: registry_number
+your_facility_name_field: facility_name
+your_address_field: address
+your_latitude_field: lat
+your_longitude_field: lon
+your_region_field: region
+your_municipality_field: municipality
+your_zip_field: zip
+your_purpose_field: purpose

@@ -1,0 +1,7 @@
+.env
+config/field_map.yaml
+outputs/
+*.shp
+.venv/
+._*
+__pycache__/

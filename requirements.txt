@@ -1,0 +1,11 @@
+pandas
+geopandas>=1.0
+shapely
+pyyaml
+python-dotenv
+PyCap
+sqlalchemy>=2
+geoalchemy2
+psycopg2-binary
+streamlit>=1.36
+pydeck
