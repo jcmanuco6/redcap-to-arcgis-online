@@ -31,6 +31,14 @@ Finally, the data was published as a **web layer from ArcGIS Pro**.
 
 ![Data processing workflow](docs/architecture-drawio.png)
 
+![Dashboard map with inspection points by health region](docs/dashboard-top.jpg)
+
+*Dashboard map: inspection points over Puerto Rico's health regions, captured with the private data file.*
+
+![Dashboard legend, facility type donut and inspections by region](docs/dashboard-bottom.jpg)
+
+*Facility type breakdown and inspections by health region, from the same private data.*
+
 ## Original environment
 
 Either of two conda environments:
@@ -42,7 +50,7 @@ Either of two conda environments:
 
 This repository is a small rebuild of the facility inspection pipeline. It contains no original code or
 credentials: it reads secrets and source field names from untracked files, and replaces the web layer with a
-Streamlit and pydeck dashboard. **The repository holds no inspection records.** Without a private data file, the
+Streamlit and pydeck dashboard. **The repository holds no inspection record files.** Without a private data file, the
 dashboard and the pipeline run on synthetic sample data.
 
 | Original | Rebuild |
@@ -110,7 +118,7 @@ Checks on the real data file are skipped when it is absent.
 
 ## Limitations
 
-- **The data in this repository is synthetic.** The real data file identifies real facilities, and some
+- **The data files in this repository are synthetic**, but the screenshots show real locations and counts. The real data file identifies real facilities, and some
   addresses may name a person. Do not commit it or deploy it publicly without authorisation from its owner.
 - **The live REDCap export is untested** in this rebuild.
 - **The PostGIS load is untested** in this rebuild. It runs only when `DATABASE_URL` is set, needs the
