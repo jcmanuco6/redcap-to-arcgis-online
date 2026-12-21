@@ -9,7 +9,7 @@ import yaml
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
-SAMPLE_CSV = ROOT / "data" / "sample_inspections.csv"
+SAMPLE_CSV = ROOT / "sample" / "sample_inspections.csv"
 TYPES_YAML = ROOT / "config" / "facility_types.yaml"
 FIELD_MAP_YAML = ROOT / "config" / "field_map.yaml"
 OUTPUT_GPKG = ROOT / "outputs" / "inspections.gpkg"
@@ -98,7 +98,7 @@ def load(gdf):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--sample", action="store_true", help="read data/sample_inspections.csv")
+    parser.add_argument("--sample", action="store_true", help="read sample/sample_inspections.csv")
     args = parser.parse_args()
 
     load_dotenv(ROOT / ".env")

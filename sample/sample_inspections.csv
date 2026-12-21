@@ -1,0 +1,301 @@
+inspector,facility_type_code,inspection_date,registry_number,facility_name,address,lat,lon,region,municipality,zip,purpose
+inspector_01,10,2025-10-15,FAKE-0001,Example Port 001,204 Calle Ficticia,18.08092,-66.82081,07,Ponce,00000,new registration
+inspector_05,10,2025-01-04,FAKE-0002,Example Port 002,778 Calle Ficticia,18.22983,-66.83547,02,Arecibo,00000,routine
+inspector_02,6,2025-02-17,FAKE-0003,Example School 003,390 Calle Ficticia,18.16228,-66.91342,06,Mayagüez,00000,routine
+inspector_08,1,2025-10-02,FAKE-0004,Example Clinic 004,128 Calle Ficticia,18.16351,-66.78257,07,Ponce,00000,follow-up
+inspector_04,6,2025-12-27,FAKE-0005,Example School 005,72 Calle Ficticia,18.14675,-66.34563,07,Ponce,00000,routine
+inspector_02,4,2025-07-14,FAKE-0006,Example Correctional Unit 006,285 Calle Ficticia,18.30511,-65.91773,04,Caguas,00000,follow-up
+inspector_05,4,2025-12-26,FAKE-0007,Example Correctional Unit 007,960 Calle Ficticia,18.17039,-66.65578,07,Ponce,00000,new registration
+inspector_04,12,2025-03-25,FAKE-0008,Example Veterinary Clinic 008,474 Calle Ficticia,18.25101,-66.89463,06,Mayagüez,00000,follow-up
+inspector_06,4,2025-01-29,FAKE-0009,Example Correctional Unit 009,235 Calle Ficticia,18.35538,-66.27421,03,Bayamón,00000,routine
+inspector_06,10,2025-04-19,FAKE-0010,Example Port 010,672 Calle Ficticia,18.18238,-67.02057,06,Mayagüez,00000,follow-up
+inspector_03,5,2025-05-07,FAKE-0011,Example Dental Office 011,763 Calle Ficticia,18.35180,-66.54938,02,Arecibo,00000,new registration
+inspector_07,10,2025-07-05,FAKE-0012,Example Port 012,225 Calle Ficticia,18.29651,-66.58588,02,Arecibo,00000,routine
+inspector_03,2,2025-11-18,FAKE-0013,Example Imaging Center 013,164 Calle Ficticia,,-66.50000,06,Mayagüez,00000,new registration
+inspector_05,8,2025-10-11,FAKE-0014,Example Plant 014,882 Calle Ficticia,18.07096,-66.64206,07,Ponce,00000,routine
+inspector_06,5,2025-02-27,FAKE-0015,Example Dental Office 015,301 Calle Ficticia,18.08780,-66.03825,04,Caguas,00000,follow-up
+inspector_05,12,2025-09-14,FAKE-0016,Example Veterinary Clinic 016,781 Calle Ficticia,18.05107,-66.23349,04,Caguas,00000,routine
+inspector_04,11,2025-03-20,FAKE-0017,Example Radiotherapy Center 017,383 Calle Ficticia,18.08512,-66.34964,07,Ponce,00000,routine
+inspector_06,1,2025-09-08,FAKE-0018,Example Clinic 018,20 Calle Ficticia,18.30695,-66.46358,02,Arecibo,00000,routine
+inspector_04,5,2025-01-30,FAKE-0019,Example Dental Office 019,247 Calle Ficticia,18.33998,-66.10200,03,Bayamón,00000,new registration
+inspector_03,2,2025-03-07,FAKE-0020,Example Imaging Center 020,676 Calle Ficticia,18.23113,-65.79308,05,Fajardo,00000,follow-up
+inspector_07,10,2025-04-19,FAKE-0021,Example Port 021,952 Calle Ficticia,18.24147,-65.78391,05,Fajardo,00000,new registration
+inspector_06,7,2025-08-13,FAKE-0022,Example Hospital 022,922 Calle Ficticia,18.27766,-66.24446,03,Bayamón,00000,new registration
+inspector_04,1,2025-10-29,FAKE-0023,Example Clinic 023,226 Calle Ficticia,18.13181,-67.02317,06,Mayagüez,00000,routine
+inspector_06,1,2025-02-06,FAKE-0024,Example Clinic 024,527 Calle Ficticia,18.25826,-66.82527,02,Arecibo,00000,routine
+inspector_08,12,2025-05-05,FAKE-0025,Example Veterinary Clinic 025,804 Calle Ficticia,18.21019,-66.45292,07,Ponce,00000,follow-up
+inspector_06,7,2025-08-05,FAKE-0026,Example Hospital 026,421 Calle Ficticia,18.11284,-66.98368,06,Mayagüez,00000,follow-up
+inspector_02,11,2025-02-01,FAKE-0027,Example Radiotherapy Center 027,413 Calle Ficticia,18.06788,-66.31585,07,Ponce,00000,new registration
+inspector_08,4,2025-03-13,FAKE-0028,Example Correctional Unit 028,433 Calle Ficticia,18.33435,-66.80161,02,Arecibo,00000,routine
+inspector_02,8,2025-01-26,FAKE-0029,Example Plant 029,668 Calle Ficticia,18.13244,-65.99208,04,Caguas,00000,new registration
+inspector_03,4,2025-07-28,FAKE-0030,Example Correctional Unit 030,498 Calle Ficticia,18.36977,-65.98836,08,San Juan,00000,follow-up
+inspector_01,7,2025-07-19,FAKE-0031,Example Hospital 031,272 Calle Ficticia,18.18234,-67.02964,06,Mayagüez,00000,follow-up
+inspector_08,9,2025-03-21,FAKE-0032,Example Forensic Lab 032,195 Calle Ficticia,18.27988,-66.22339,03,Bayamón,00000,follow-up
+inspector_06,1,2025-01-30,FAKE-0033,Example Clinic 033,52 Calle Ficticia,18.06930,-66.21712,04,Caguas,00000,new registration
+inspector_02,1,2025-04-06,FAKE-0034,Example Clinic 034,71 Calle Ficticia,18.35340,-66.46265,02,Arecibo,00000,new registration
+inspector_04,10,2025-10-24,FAKE-0035,Example Port 035,609 Calle Ficticia,18.33440,-66.61547,02,Arecibo,00000,routine
+inspector_06,9,2025-05-14,FAKE-0036,Example Forensic Lab 036,210 Calle Ficticia,18.18834,-66.39959,07,Ponce,00000,new registration
+inspector_05,11,2025-08-23,FAKE-0037,Example Radiotherapy Center 037,324 Calle Ficticia,18.12877,-66.62506,07,Ponce,00000,routine
+inspector_02,2,2025-10-03,FAKE-0038,Example Imaging Center 038,219 Calle Ficticia,18.25498,-66.42441,03,Bayamón,00000,new registration
+inspector_06,4,2025-05-26,FAKE-0039,Example Correctional Unit 039,162 Calle Ficticia,18.35798,-66.04296,08,San Juan,00000,follow-up
+inspector_01,11,2025-12-08,FAKE-0040,Example Radiotherapy Center 040,837 Calle Ficticia,18.28217,-66.36599,03,Bayamón,00000,new registration
+inspector_05,3,2025-03-01,FAKE-0041,Example Private Office 041,912 Calle Ficticia,18.26892,-65.97328,04,Caguas,00000,routine
+inspector_06,4,2025-04-15,FAKE-0042,Example Correctional Unit 042,704 Calle Ficticia,18.10130,-66.76189,07,Ponce,00000,new registration
+inspector_02,1,2025-11-21,FAKE-0043,Example Clinic 043,434 Calle Ficticia,18.21678,-66.79865,02,Arecibo,00000,follow-up
+inspector_03,5,2025-08-15,FAKE-0044,Example Dental Office 044,565 Calle Ficticia,18.16007,-66.94302,06,Mayagüez,00000,new registration
+inspector_03,12,2025-10-07,FAKE-0045,Example Veterinary Clinic 045,37 Calle Ficticia,25.76000,-80.19000,06,Mayagüez,00000,follow-up
+inspector_06,5,2025-01-21,FAKE-0046,Example Dental Office 046,921 Calle Ficticia,18.09887,-66.94707,06,Mayagüez,00000,follow-up
+inspector_07,9,2025-11-14,FAKE-0047,Example Forensic Lab 047,768 Calle Ficticia,18.13234,-66.97665,06,Mayagüez,00000,routine
+inspector_07,3,2025-01-13,FAKE-0048,Example Private Office 048,184 Calle Ficticia,18.12812,-66.90500,06,Mayagüez,00000,new registration
+inspector_04,11,2025-05-17,FAKE-0049,Example Radiotherapy Center 049,164 Calle Ficticia,18.30819,-66.60594,02,Arecibo,00000,new registration
+inspector_04,4,2025-08-24,FAKE-0050,Example Correctional Unit 050,359 Calle Ficticia,18.33782,-66.06969,08,San Juan,00000,follow-up
+inspector_04,11,2025-07-24,FAKE-0051,Example Radiotherapy Center 051,337 Calle Ficticia,18.33754,-66.83249,02,Arecibo,00000,follow-up
+inspector_07,11,2025-12-14,FAKE-0052,Example Radiotherapy Center 052,864 Calle Ficticia,18.36907,-66.76505,02,Arecibo,00000,new registration
+inspector_03,5,2025-10-25,FAKE-0053,Example Dental Office 053,986 Calle Ficticia,-66.50000,18.20000,04,Caguas,00000,follow-up
+inspector_07,6,2025-11-07,FAKE-0054,Example School 054,524 Calle Ficticia,18.24687,-66.68518,02,Arecibo,00000,routine
+inspector_07,12,2025-01-01,FAKE-0055,Example Veterinary Clinic 055,533 Calle Ficticia,18.24027,-66.79433,02,Arecibo,00000,new registration
+inspector_06,4,2025-08-09,FAKE-0056,Example Correctional Unit 056,72 Calle Ficticia,18.36029,-66.21555,03,Bayamón,00000,new registration
+inspector_05,2,2025-09-17,FAKE-0057,Example Imaging Center 057,317 Calle Ficticia,18.25564,-66.30394,03,Bayamón,00000,new registration
+inspector_04,3,2025-08-04,FAKE-0058,Example Private Office 058,681 Calle Ficticia,,,07,Ponce,00000,follow-up
+inspector_07,5,2025-10-08,FAKE-0059,Example Dental Office 059,854 Calle Ficticia,18.34793,-66.36138,03,Bayamón,00000,routine
+inspector_06,10,2025-08-27,FAKE-0060,Example Port 060,453 Calle Ficticia,18.11936,-66.15709,04,Caguas,00000,follow-up
+inspector_03,12,2025-12-04,FAKE-0061,Example Veterinary Clinic 061,87 Calle Ficticia,18.21869,-66.14752,04,Caguas,00000,follow-up
+inspector_05,4,2025-04-26,FAKE-0062,Example Correctional Unit 062,826 Calle Ficticia,18.25887,-66.69777,02,Arecibo,00000,routine
+inspector_02,10,2025-08-22,FAKE-0063,Example Port 063,425 Calle Ficticia,18.06525,-65.91928,04,Caguas,00000,new registration
+inspector_04,7,2025-03-17,FAKE-0064,Example Hospital 064,672 Calle Ficticia,18.28705,-66.63923,02,Arecibo,00000,new registration
+inspector_07,2,2025-04-23,FAKE-0065,Example Imaging Center 065,181 Calle Ficticia,18.29782,-66.17594,03,Bayamón,00000,new registration
+inspector_08,2,2025-03-10,FAKE-0066,Example Imaging Center 066,821 Calle Ficticia,18.06657,-66.80096,07,Ponce,00000,follow-up
+inspector_07,8,2025-10-08,FAKE-0067,Example Plant 067,457 Calle Ficticia,18.37600,-66.38546,03,Bayamón,00000,routine
+inspector_05,4,2025-09-24,FAKE-0068,Example Correctional Unit 068,497 Calle Ficticia,18.20664,-66.78897,07,Ponce,00000,new registration
+inspector_05,4,2025-06-21,FAKE-0069,Example Correctional Unit 069,328 Calle Ficticia,18.19516,-66.24375,04,Caguas,00000,new registration
+inspector_04,3,2025-02-02,FAKE-0070,Example Private Office 070,425 Calle Ficticia,18.09977,-66.64036,07,Ponce,00000,follow-up
+inspector_07,7,2025-10-27,FAKE-0071,Example Hospital 071,969 Calle Ficticia,18.20376,-67.02528,06,Mayagüez,00000,new registration
+inspector_01,8,2025-06-30,FAKE-0072,Example Plant 072,306 Calle Ficticia,0,0,03,Bayamón,00000,follow-up
+inspector_04,12,2025-09-07,FAKE-0073,Example Veterinary Clinic 073,225 Calle Ficticia,18.36463,-66.59717,02,Arecibo,00000,follow-up
+inspector_07,11,2025-03-26,FAKE-0074,Example Radiotherapy Center 074,861 Calle Ficticia,18.05958,-66.69664,07,Ponce,00000,follow-up
+inspector_01,7,2025-02-12,FAKE-0075,Example Hospital 075,659 Calle Ficticia,18.37364,-66.45905,02,Arecibo,00000,follow-up
+inspector_06,7,2025-04-19,FAKE-0076,Example Hospital 076,466 Calle Ficticia,18.20236,-67.03966,06,Mayagüez,00000,follow-up
+inspector_05,7,2025-02-11,FAKE-0077,Example Hospital 077,482 Calle Ficticia,18.34028,-66.76609,02,Arecibo,00000,routine
+inspector_02,4,2025-11-30,FAKE-0078,Example Correctional Unit 078,42 Calle Ficticia,18.06719,-65.95770,04,Caguas,00000,routine
+inspector_04,3,2025-03-06,FAKE-0079,Example Private Office 079,485 Calle Ficticia,18.24592,-65.89552,04,Caguas,00000,new registration
+inspector_06,5,2025-03-27,FAKE-0080,Example Dental Office 080,621 Calle Ficticia,18.36276,-66.54196,02,Arecibo,00000,new registration
+inspector_05,3,2025-02-25,FAKE-0081,Example Private Office 081,593 Calle Ficticia,18.31339,-65.72889,05,Fajardo,00000,routine
+inspector_07,7,2025-04-12,FAKE-0082,Example Hospital 082,78 Calle Ficticia,18.24001,-66.01037,04,Caguas,00000,new registration
+inspector_02,5,2025-10-17,FAKE-0083,Example Dental Office 083,802 Calle Ficticia,18.25699,-66.97772,06,Mayagüez,00000,routine
+inspector_06,9,2025-01-07,FAKE-0084,Example Forensic Lab 084,870 Calle Ficticia,18.19136,-66.65531,07,Ponce,00000,follow-up
+inspector_08,11,2025-12-29,FAKE-0085,Example Radiotherapy Center 085,157 Calle Ficticia,18.08483,-65.94705,04,Caguas,00000,follow-up
+inspector_08,10,2025-08-27,FAKE-0086,Example Port 086,447 Calle Ficticia,18.22218,-66.31945,03,Bayamón,00000,new registration
+inspector_05,2,2025-08-19,FAKE-0087,Example Imaging Center 087,250 Calle Ficticia,18.15636,-66.80541,07,Ponce,00000,follow-up
+inspector_06,8,2025-04-04,FAKE-0088,Example Plant 088,500 Calle Ficticia,18.27050,-66.69632,02,Arecibo,00000,routine
+inspector_05,10,2025-10-12,FAKE-0089,Example Port 089,11 Calle Ficticia,18.13526,-66.76441,07,Ponce,00000,new registration
+inspector_04,8,2025-12-20,FAKE-0090,Example Plant 090,488 Calle Ficticia,18.23113,-65.74158,05,Fajardo,00000,new registration
+inspector_04,5,2025-07-27,FAKE-0091,Example Dental Office 091,709 Calle Ficticia,18.19790,-67.07931,06,Mayagüez,00000,routine
+inspector_06,9,2025-08-06,FAKE-0092,Example Forensic Lab 092,764 Calle Ficticia,18.24191,-66.53209,07,Ponce,00000,new registration
+inspector_04,5,2025-03-03,FAKE-0093,Example Dental Office 093,739 Calle Ficticia,18.28194,-66.77490,02,Arecibo,00000,routine
+inspector_03,12,2025-04-09,FAKE-0094,Example Veterinary Clinic 094,222 Calle Ficticia,18.29515,-65.95895,04,Caguas,00000,new registration
+inspector_05,9,2025-02-21,FAKE-0095,Example Forensic Lab 095,853 Calle Ficticia,18.28911,-65.92807,04,Caguas,00000,routine
+inspector_03,12,2025-05-21,FAKE-0096,Example Veterinary Clinic 096,47 Calle Ficticia,18.16909,-66.73728,07,Ponce,00000,routine
+inspector_02,8,2025-01-07,FAKE-0097,Example Plant 097,588 Calle Ficticia,18.28015,-66.94846,06,Mayagüez,00000,follow-up
+inspector_05,1,2025-09-02,FAKE-0098,Example Clinic 098,117 Calle Ficticia,18.19535,-66.87876,06,Mayagüez,00000,routine
+inspector_03,1,2025-03-18,FAKE-0099,Example Clinic 099,831 Calle Ficticia,18.07445,-66.34467,07,Ponce,00000,new registration
+inspector_07,9,2025-11-07,FAKE-0100,Example Forensic Lab 100,611 Calle Ficticia,18.23107,-65.84540,04,Caguas,00000,new registration
+inspector_05,8,2025-10-29,FAKE-0101,Example Plant 101,440 Calle Ficticia,18.22245,-66.55938,07,Ponce,00000,follow-up
+inspector_04,2,2025-11-17,FAKE-0102,Example Imaging Center 102,217 Calle Ficticia,18.06988,-65.94787,04,Caguas,00000,follow-up
+inspector_03,2,2025-01-02,FAKE-0103,Example Imaging Center 103,419 Calle Ficticia,18.10183,-66.89142,06,Mayagüez,00000,follow-up
+inspector_05,5,2025-12-26,FAKE-0104,Example Dental Office 104,881 Calle Ficticia,18.20507,-67.06083,06,Mayagüez,00000,follow-up
+inspector_04,11,2025-08-06,FAKE-0105,Example Radiotherapy Center 105,118 Calle Ficticia,18.12703,-66.78253,07,Ponce,00000,new registration
+inspector_02,3,2025-01-31,FAKE-0106,Example Private Office 106,170 Calle Ficticia,18.09917,-66.78124,07,Ponce,00000,follow-up
+inspector_02,8,2025-08-28,FAKE-0107,Example Plant 107,706 Calle Ficticia,18.32200,-65.99457,04,Caguas,00000,follow-up
+inspector_08,8,2025-02-11,FAKE-0108,Example Plant 108,613 Calle Ficticia,18.36108,-66.49943,02,Arecibo,00000,routine
+inspector_02,1,2025-04-28,FAKE-0109,Example Clinic 109,985 Calle Ficticia,18.29240,-66.37554,03,Bayamón,00000,new registration
+inspector_05,11,2025-10-23,FAKE-0110,Example Radiotherapy Center 110,42 Calle Ficticia,18.23982,-65.95906,04,Caguas,00000,routine
+inspector_07,3,2025-11-22,FAKE-0111,Example Private Office 111,834 Calle Ficticia,18.26500,-66.00071,04,Caguas,00000,follow-up
+inspector_02,6,2025-03-24,FAKE-0112,Example School 112,338 Calle Ficticia,18.28110,-65.81016,05,Fajardo,00000,follow-up
+inspector_01,9,2025-08-21,FAKE-0113,Example Forensic Lab 113,91 Calle Ficticia,18.14511,-65.96577,04,Caguas,00000,follow-up
+inspector_01,9,2025-12-03,FAKE-0114,Example Forensic Lab 114,891 Calle Ficticia,18.08825,-66.17294,04,Caguas,00000,new registration
+inspector_08,10,2025-11-17,FAKE-0115,Example Port 115,453 Calle Ficticia,"18,20000","-66,50000",07,Ponce,00000,routine
+inspector_08,8,2025-03-04,FAKE-0116,Example Plant 116,30 Calle Ficticia,18.23124,-65.98679,04,Caguas,00000,new registration
+inspector_01,9,2025-10-10,FAKE-0117,Example Forensic Lab 117,418 Calle Ficticia,18.12897,-66.90995,06,Mayagüez,00000,routine
+inspector_03,2,2025-09-13,FAKE-0118,Example Imaging Center 118,956 Calle Ficticia,18.32766,-66.96385,01,Aguadilla,00000,new registration
+inspector_08,8,2025-05-05,FAKE-0119,Example Plant 119,468 Calle Ficticia,18.28279,-66.60141,02,Arecibo,00000,new registration
+inspector_03,12,2025-02-05,FAKE-0120,Example Veterinary Clinic 120,283 Calle Ficticia,18.11290,-66.38075,07,Ponce,00000,follow-up
+inspector_05,1,2025-06-02,FAKE-0121,Example Clinic 121,858 Calle Ficticia,18.30995,-66.77939,02,Arecibo,00000,new registration
+inspector_08,8,2025-06-26,FAKE-0122,Example Plant 122,341 Calle Ficticia,18.26778,-66.06169,04,Caguas,00000,new registration
+inspector_04,4,2025-10-20,FAKE-0123,Example Correctional Unit 123,393 Calle Ficticia,18.17448,-65.98058,04,Caguas,00000,routine
+inspector_07,8,2025-07-17,FAKE-0124,Example Plant 124,680 Calle Ficticia,18.18556,-66.71819,07,Ponce,00000,new registration
+inspector_06,9,2025-02-21,FAKE-0125,Example Forensic Lab 125,896 Calle Ficticia,18.28439,-65.89186,04,Caguas,00000,follow-up
+inspector_07,3,2025-12-02,FAKE-0126,Example Private Office 126,994 Calle Ficticia,N/A,N/A,01,Aguadilla,00000,routine
+inspector_07,10,2025-11-29,FAKE-0127,Example Port 127,83 Calle Ficticia,18.30790,-66.78197,02,Arecibo,00000,follow-up
+inspector_08,6,2025-10-05,FAKE-0128,Example School 128,37 Calle Ficticia,18.33358,-66.64399,02,Arecibo,00000,new registration
+inspector_02,4,2025-08-11,FAKE-0129,Example Correctional Unit 129,101 Calle Ficticia,18.25828,-65.99489,04,Caguas,00000,new registration
+inspector_01,5,2025-01-24,FAKE-0130,Example Dental Office 130,333 Calle Ficticia,18.08317,-66.90036,06,Mayagüez,00000,routine
+inspector_07,9,2025-10-17,FAKE-0131,Example Forensic Lab 131,699 Calle Ficticia,18.17370,-66.92532,06,Mayagüez,00000,routine
+inspector_04,10,2025-09-12,FAKE-0132,Example Port 132,935 Calle Ficticia,18.07606,-66.05499,04,Caguas,00000,new registration
+inspector_01,5,2025-08-27,FAKE-0133,Example Dental Office 133,923 Calle Ficticia,18.20218,-66.79523,07,Ponce,00000,follow-up
+inspector_05,6,2025-11-24,FAKE-0134,Example School 134,986 Calle Ficticia,18.10213,-66.56992,07,Ponce,00000,follow-up
+inspector_08,7,2025-02-24,FAKE-0135,Example Hospital 135,243 Calle Ficticia,18.20076,-66.73745,07,Ponce,00000,follow-up
+inspector_01,5,2025-12-04,FAKE-0136,Example Dental Office 136,406 Calle Ficticia,18.23969,-65.90877,04,Caguas,00000,follow-up
+inspector_08,1,2025-05-27,FAKE-0137,Example Clinic 137,795 Calle Ficticia,18.33547,-66.16603,03,Bayamón,00000,routine
+inspector_05,10,2025-12-14,FAKE-0138,Example Port 138,774 Calle Ficticia,18.16627,-66.33606,03,Bayamón,00000,new registration
+inspector_01,2,2025-06-08,FAKE-0139,Example Imaging Center 139,808 Calle Ficticia,18.27468,-66.93586,06,Mayagüez,00000,follow-up
+inspector_06,5,2025-08-01,FAKE-0140,Example Dental Office 140,180 Calle Ficticia,18.17040,-66.94231,06,Mayagüez,00000,routine
+inspector_05,9,2025-03-26,FAKE-0141,Example Forensic Lab 141,264 Calle Ficticia,18.20000,,04,Caguas,00000,follow-up
+inspector_08,2,2025-02-08,FAKE-0142,Example Imaging Center 142,145 Calle Ficticia,18.25837,-65.70851,05,Fajardo,00000,routine
+inspector_06,9,2025-02-16,FAKE-0143,Example Forensic Lab 143,810 Calle Ficticia,18.28899,-65.92407,04,Caguas,00000,follow-up
+inspector_05,11,2025-10-27,FAKE-0144,Example Radiotherapy Center 144,391 Calle Ficticia,18.22707,-66.55426,07,Ponce,00000,new registration
+inspector_06,1,2025-11-09,FAKE-0145,Example Clinic 145,227 Calle Ficticia,18.23408,-65.84856,04,Caguas,00000,new registration
+inspector_07,5,2025-03-01,FAKE-0146,Example Dental Office 146,144 Calle Ficticia,18.32187,-66.00873,04,Caguas,00000,routine
+inspector_04,2,2025-10-03,FAKE-0147,Example Imaging Center 147,139 Calle Ficticia,18.25957,-65.79162,05,Fajardo,00000,follow-up
+inspector_07,9,2025-10-28,FAKE-0148,Example Forensic Lab 148,761 Calle Ficticia,18.27126,-66.20823,03,Bayamón,00000,new registration
+inspector_07,8,2025-05-24,FAKE-0149,Example Plant 149,34 Calle Ficticia,18.18691,-66.98117,06,Mayagüez,00000,new registration
+inspector_02,6,2025-12-18,FAKE-0150,Example School 150,377 Calle Ficticia,18.19632,-65.95933,04,Caguas,00000,new registration
+inspector_04,5,2025-03-04,FAKE-0151,Example Dental Office 151,972 Calle Ficticia,18.26279,-67.02734,06,Mayagüez,00000,follow-up
+inspector_01,1,2025-06-20,FAKE-0152,Example Clinic 152,250 Calle Ficticia,18.11999,-66.33261,07,Ponce,00000,routine
+inspector_04,9,2025-10-28,FAKE-0153,Example Forensic Lab 153,222 Calle Ficticia,18.11772,-66.10422,04,Caguas,00000,routine
+inspector_05,1,2025-03-16,FAKE-0154,Example Clinic 154,134 Calle Ficticia,18.09869,-66.01936,04,Caguas,00000,new registration
+inspector_03,1,2025-01-08,FAKE-0155,Example Clinic 155,367 Calle Ficticia,18.10758,-66.30673,04,Caguas,00000,routine
+inspector_07,3,2025-09-27,FAKE-0156,Example Private Office 156,117 Calle Ficticia,18.05521,-66.78156,07,Ponce,00000,new registration
+inspector_02,10,2025-08-20,FAKE-0157,Example Port 157,516 Calle Ficticia,18.19793,-66.66555,07,Ponce,00000,routine
+inspector_05,11,2025-08-23,FAKE-0158,Example Radiotherapy Center 158,659 Calle Ficticia,18.22564,-65.72769,05,Fajardo,00000,routine
+inspector_02,11,2025-09-09,FAKE-0159,Example Radiotherapy Center 159,730 Calle Ficticia,18.20806,-66.61806,07,Ponce,00000,follow-up
+inspector_03,2,2025-05-21,FAKE-0160,Example Imaging Center 160,640 Calle Ficticia,18.07666,-66.37004,07,Ponce,00000,new registration
+inspector_05,10,2025-08-21,FAKE-0161,Example Port 161,518 Calle Ficticia,18.28501,-66.64291,02,Arecibo,00000,new registration
+inspector_04,11,2025-08-09,FAKE-0162,Example Radiotherapy Center 162,463 Calle Ficticia,18.31172,-66.96270,06,Mayagüez,00000,routine
+inspector_02,12,2025-06-10,FAKE-0163,Example Veterinary Clinic 163,438 Calle Ficticia,18.32305,-66.62152,02,Arecibo,00000,follow-up
+inspector_02,8,2025-02-16,FAKE-0164,Example Plant 164,852 Calle Ficticia,18.17352,-66.91683,06,Mayagüez,00000,routine
+inspector_01,3,2025-10-28,FAKE-0165,Example Private Office 165,980 Calle Ficticia,18.08187,-66.21344,04,Caguas,00000,new registration
+inspector_07,11,2025-01-27,FAKE-0166,Example Radiotherapy Center 166,992 Calle Ficticia,18.27110,-66.60703,02,Arecibo,00000,follow-up
+inspector_03,4,2025-12-03,FAKE-0167,Example Correctional Unit 167,494 Calle Ficticia,18.16604,-66.40650,07,Ponce,00000,routine
+inspector_05,2,2025-10-21,FAKE-0168,Example Imaging Center 168,232 Calle Ficticia,18.16554,-66.43248,07,Ponce,00000,follow-up
+inspector_01,10,2025-11-08,FAKE-0169,Example Port 169,952 Calle Ficticia,18.37160,-66.11789,03,Bayamón,00000,new registration
+inspector_05,12,2025-06-23,FAKE-0170,Example Veterinary Clinic 170,360 Calle Ficticia,18.13826,-66.88350,06,Mayagüez,00000,routine
+inspector_03,2,2025-11-21,FAKE-0171,Example Imaging Center 171,996 Calle Ficticia,18.09727,-66.31119,04,Caguas,00000,routine
+inspector_06,8,2025-03-22,FAKE-0172,Example Plant 172,379 Calle Ficticia,18.22506,-66.64857,07,Ponce,00000,follow-up
+inspector_01,2,2025-03-21,FAKE-0173,Example Imaging Center 173,162 Calle Ficticia,18.30636,-66.41889,03,Bayamón,00000,new registration
+inspector_08,7,2025-11-07,FAKE-0174,Example Hospital 174,453 Calle Ficticia,18.07692,-66.56826,07,Ponce,00000,follow-up
+inspector_02,7,2025-05-26,FAKE-0175,Example Hospital 175,695 Calle Ficticia,18.29913,-66.96342,06,Mayagüez,00000,new registration
+inspector_07,4,2025-11-03,FAKE-0176,Example Correctional Unit 176,57 Calle Ficticia,18.22389,-66.72990,07,Ponce,00000,routine
+inspector_05,5,2025-06-17,FAKE-0177,Example Dental Office 177,123 Calle Ficticia,18.36196,-66.17918,03,Bayamón,00000,routine
+inspector_04,9,2025-09-14,FAKE-0178,Example Forensic Lab 178,573 Calle Ficticia,18.19212,-66.94498,06,Mayagüez,00000,new registration
+inspector_07,1,2025-01-10,FAKE-0179,Example Clinic 179,471 Calle Ficticia,18.07378,-66.06588,04,Caguas,00000,routine
+inspector_07,12,2025-05-29,FAKE-0180,Example Veterinary Clinic 180,118 Calle Ficticia,18.24000,-66.41192,03,Bayamón,00000,follow-up
+inspector_08,10,2025-12-20,FAKE-0181,Example Port 181,942 Calle Ficticia,18.15717,-66.13841,04,Caguas,00000,follow-up
+inspector_07,10,2025-09-26,FAKE-0182,Example Port 182,81 Calle Ficticia,18.32868,-66.80802,02,Arecibo,00000,follow-up
+inspector_02,3,2025-09-19,FAKE-0183,Example Private Office 183,649 Calle Ficticia,18.29612,-66.83411,02,Arecibo,00000,routine
+inspector_03,6,2025-05-01,FAKE-0184,Example School 184,106 Calle Ficticia,18.11399,-66.16853,04,Caguas,00000,routine
+inspector_02,11,2025-04-01,FAKE-0185,Example Radiotherapy Center 185,975 Calle Ficticia,18.10725,-66.91656,06,Mayagüez,00000,new registration
+inspector_06,8,2025-11-18,FAKE-0186,Example Plant 186,324 Calle Ficticia,18.29897,-66.18815,03,Bayamón,00000,routine
+inspector_01,5,2025-06-30,FAKE-0187,Example Dental Office 187,520 Calle Ficticia,18.20474,-66.34234,03,Bayamón,00000,routine
+inspector_02,5,2025-11-27,FAKE-0188,Example Dental Office 188,885 Calle Ficticia,18.19913,-67.03173,06,Mayagüez,00000,routine
+inspector_01,9,2025-08-19,FAKE-0189,Example Forensic Lab 189,931 Calle Ficticia,18.21733,-66.54475,07,Ponce,00000,new registration
+inspector_01,3,2025-08-19,FAKE-0190,Example Private Office 190,106 Calle Ficticia,18.15610,-66.52925,07,Ponce,00000,follow-up
+inspector_04,1,2025-12-29,FAKE-0191,Example Clinic 191,449 Calle Ficticia,18.23096,-65.75785,05,Fajardo,00000,follow-up
+inspector_07,5,2025-07-29,FAKE-0192,Example Dental Office 192,794 Calle Ficticia,18.25124,-66.66332,02,Arecibo,00000,follow-up
+inspector_02,6,2025-06-18,FAKE-0193,Example School 193,97 Calle Ficticia,18.06728,-66.34294,07,Ponce,00000,new registration
+inspector_03,11,2025-06-20,FAKE-0194,Example Radiotherapy Center 194,84 Calle Ficticia,18.14377,-66.23152,04,Caguas,00000,new registration
+inspector_07,11,2025-03-08,FAKE-0195,Example Radiotherapy Center 195,610 Calle Ficticia,18.35253,-66.72772,02,Arecibo,00000,new registration
+inspector_03,6,2025-12-10,FAKE-0196,Example School 196,720 Calle Ficticia,18.26025,-65.81713,05,Fajardo,00000,new registration
+inspector_07,11,2025-09-18,FAKE-0197,Example Radiotherapy Center 197,371 Calle Ficticia,18.33862,-65.87944,04,Caguas,00000,routine
+inspector_04,8,2025-04-26,FAKE-0198,Example Plant 198,141 Calle Ficticia,18.10949,-66.84297,07,Ponce,00000,routine
+inspector_01,9,2025-12-05,FAKE-0199,Example Forensic Lab 199,345 Calle Ficticia,18.32866,-66.97863,01,Aguadilla,00000,new registration
+inspector_03,12,2025-08-13,FAKE-0200,Example Veterinary Clinic 200,45 Calle Ficticia,18.17432,-66.90530,06,Mayagüez,00000,follow-up
+inspector_05,10,2025-08-18,FAKE-0201,Example Port 201,240 Calle Ficticia,18.28746,-65.93649,04,Caguas,00000,new registration
+inspector_06,4,2025-12-14,FAKE-0202,Example Correctional Unit 202,970 Calle Ficticia,18.36865,-66.15876,03,Bayamón,00000,new registration
+inspector_07,7,2025-03-24,FAKE-0203,Example Hospital 203,837 Calle Ficticia,18.28002,-65.83801,05,Fajardo,00000,routine
+inspector_08,11,2025-07-10,FAKE-0204,Example Radiotherapy Center 204,568 Calle Ficticia,18.09567,-66.80000,07,Ponce,00000,routine
+inspector_03,2,2025-05-20,FAKE-0205,Example Imaging Center 205,461 Calle Ficticia,18.22025,-66.95039,06,Mayagüez,00000,new registration
+inspector_08,4,2025-06-28,FAKE-0206,Example Correctional Unit 206,953 Calle Ficticia,18.19437,-65.96430,04,Caguas,00000,routine
+inspector_02,7,2025-07-11,FAKE-0207,Example Hospital 207,230 Calle Ficticia,18.18083,-66.65125,07,Ponce,00000,routine
+inspector_03,6,2025-03-12,FAKE-0208,Example School 208,40 Calle Ficticia,18.08270,-66.24235,04,Caguas,00000,follow-up
+inspector_08,12,2025-08-18,FAKE-0209,Example Veterinary Clinic 209,631 Calle Ficticia,18.20591,-66.10267,04,Caguas,00000,routine
+inspector_07,3,2025-02-26,FAKE-0210,Example Private Office 210,795 Calle Ficticia,18.05627,-66.84121,07,Ponce,00000,follow-up
+inspector_08,11,2025-02-02,FAKE-0211,Example Radiotherapy Center 211,114 Calle Ficticia,18.09021,-66.81387,07,Ponce,00000,follow-up
+inspector_03,4,2025-05-30,FAKE-0212,Example Correctional Unit 212,440 Calle Ficticia,18.05542,-66.48155,07,Ponce,00000,routine
+inspector_02,11,2025-09-26,FAKE-0213,Example Radiotherapy Center 213,999 Calle Ficticia,18.12939,-66.60012,07,Ponce,00000,follow-up
+inspector_01,9,2025-07-19,FAKE-0214,Example Forensic Lab 214,895 Calle Ficticia,18.22360,-66.49121,07,Ponce,00000,follow-up
+inspector_01,12,2025-07-02,FAKE-0215,Example Veterinary Clinic 215,808 Calle Ficticia,18.17767,-66.65204,07,Ponce,00000,routine
+inspector_06,10,2025-03-10,FAKE-0216,Example Port 216,46 Calle Ficticia,18.29187,-66.34609,03,Bayamón,00000,follow-up
+inspector_08,11,2025-12-23,FAKE-0217,Example Radiotherapy Center 217,491 Calle Ficticia,91.00000,-66.50000,02,Arecibo,00000,new registration
+inspector_01,8,2025-05-31,FAKE-0218,Example Plant 218,207 Calle Ficticia,18.09450,-66.24075,04,Caguas,00000,routine
+inspector_07,5,2025-10-06,FAKE-0219,Example Dental Office 219,485 Calle Ficticia,18.34231,-66.72129,02,Arecibo,00000,follow-up
+inspector_06,1,2025-05-20,FAKE-0220,Example Clinic 220,128 Calle Ficticia,18.26348,-66.75667,02,Arecibo,00000,follow-up
+inspector_06,7,2025-04-06,FAKE-0221,Example Hospital 221,509 Calle Ficticia,18.18201,-66.57232,07,Ponce,00000,new registration
+inspector_07,2,2025-02-10,FAKE-0222,Example Imaging Center 222,441 Calle Ficticia,18.35502,-66.47687,02,Arecibo,00000,new registration
+inspector_02,2,2025-06-17,FAKE-0223,Example Imaging Center 223,677 Calle Ficticia,18.24346,-65.83537,05,Fajardo,00000,follow-up
+inspector_08,12,2025-06-29,FAKE-0224,Example Veterinary Clinic 224,458 Calle Ficticia,18.24887,-66.58866,07,Ponce,00000,routine
+inspector_05,7,2025-11-24,FAKE-0225,Example Hospital 225,811 Calle Ficticia,18.35083,-66.36218,03,Bayamón,00000,routine
+inspector_03,12,2025-01-16,FAKE-0226,Example Veterinary Clinic 226,147 Calle Ficticia,18.26038,-66.66403,02,Arecibo,00000,new registration
+inspector_06,4,2025-07-05,FAKE-0227,Example Correctional Unit 227,393 Calle Ficticia,18.19460,-66.94852,06,Mayagüez,00000,new registration
+inspector_06,6,2025-08-16,FAKE-0228,Example School 228,782 Calle Ficticia,18.10063,-66.56009,07,Ponce,00000,routine
+inspector_05,11,2025-05-08,FAKE-0229,Example Radiotherapy Center 229,984 Calle Ficticia,18.22472,-66.62236,07,Ponce,00000,routine
+inspector_02,9,2025-05-15,FAKE-0230,Example Forensic Lab 230,794 Calle Ficticia,18.11140,-66.47871,07,Ponce,00000,follow-up
+inspector_08,12,2025-04-13,FAKE-0231,Example Veterinary Clinic 231,126 Calle Ficticia,18.12081,-66.36575,07,Ponce,00000,routine
+inspector_02,8,2025-12-16,FAKE-0232,Example Plant 232,991 Calle Ficticia,18.19917,-66.02159,04,Caguas,00000,follow-up
+inspector_05,5,2025-03-22,FAKE-0233,Example Dental Office 233,729 Calle Ficticia,18.28415,-66.44000,03,Bayamón,00000,new registration
+inspector_04,9,2025-03-04,FAKE-0234,Example Forensic Lab 234,206 Calle Ficticia,18.26044,-66.14756,04,Caguas,00000,routine
+inspector_06,10,2025-08-28,FAKE-0235,Example Port 235,823 Calle Ficticia,18.21303,-66.66692,07,Ponce,00000,new registration
+inspector_08,7,2025-09-27,FAKE-0236,Example Hospital 236,421 Calle Ficticia,18.34180,-67.02110,01,Aguadilla,00000,follow-up
+inspector_02,11,2025-08-19,FAKE-0237,Example Radiotherapy Center 237,478 Calle Ficticia,18.07434,-65.93314,04,Caguas,00000,new registration
+inspector_03,9,2025-03-08,FAKE-0238,Example Forensic Lab 238,444 Calle Ficticia,18.09235,-66.10514,04,Caguas,00000,new registration
+inspector_05,3,2025-03-26,FAKE-0239,Example Private Office 239,166 Calle Ficticia,18.06829,-66.95101,06,Mayagüez,00000,follow-up
+inspector_05,9,2025-02-10,FAKE-0240,Example Forensic Lab 240,257 Calle Ficticia,18.24931,-65.69155,05,Fajardo,00000,routine
+inspector_02,5,2025-09-15,FAKE-0241,Example Dental Office 241,657 Calle Ficticia,18.23178,-66.94980,06,Mayagüez,00000,routine
+inspector_06,10,2025-10-16,FAKE-0242,Example Port 242,43 Calle Ficticia,18.24161,-66.89456,06,Mayagüez,00000,routine
+inspector_04,5,2025-10-20,FAKE-0243,Example Dental Office 243,427 Calle Ficticia,18.36302,-66.17477,03,Bayamón,00000,new registration
+inspector_05,5,2025-09-05,FAKE-0244,Example Dental Office 244,251 Calle Ficticia,18.21435,-66.34740,03,Bayamón,00000,new registration
+inspector_08,3,2025-08-01,FAKE-0245,Example Private Office 245,496 Calle Ficticia,18.19967,-66.27366,03,Bayamón,00000,follow-up
+inspector_06,12,2025-06-26,FAKE-0246,Example Veterinary Clinic 246,999 Calle Ficticia,18.25020,-66.72490,02,Arecibo,00000,follow-up
+inspector_04,6,2025-08-27,FAKE-0247,Example School 247,126 Calle Ficticia,18.17228,-66.42602,07,Ponce,00000,follow-up
+inspector_07,7,2025-05-08,FAKE-0248,Example Hospital 248,986 Calle Ficticia,18.09649,-67.03927,06,Mayagüez,00000,routine
+inspector_03,4,2025-09-13,FAKE-0249,Example Correctional Unit 249,528 Calle Ficticia,18.35814,-66.23465,03,Bayamón,00000,follow-up
+inspector_08,7,2025-05-04,FAKE-0250,Example Hospital 250,221 Calle Ficticia,18.15182,-67.07219,06,Mayagüez,00000,new registration
+inspector_08,11,2025-05-27,FAKE-0251,Example Radiotherapy Center 251,550 Calle Ficticia,18.06668,-66.50613,07,Ponce,00000,routine
+inspector_06,12,2025-07-26,FAKE-0252,Example Veterinary Clinic 252,375 Calle Ficticia,18.19221,-66.04105,04,Caguas,00000,routine
+inspector_05,9,2025-02-07,FAKE-0253,Example Forensic Lab 253,396 Calle Ficticia,18.23819,-66.86641,02,Arecibo,00000,new registration
+inspector_02,10,2025-03-07,FAKE-0254,Example Port 254,999 Calle Ficticia,18.23145,-66.10963,04,Caguas,00000,routine
+inspector_03,6,2025-04-12,FAKE-0255,Example School 255,617 Calle Ficticia,18.31232,-66.69310,02,Arecibo,00000,new registration
+inspector_06,12,2025-08-31,FAKE-0256,Example Veterinary Clinic 256,532 Calle Ficticia,18.06328,-67.05330,06,Mayagüez,00000,follow-up
+inspector_06,10,2025-03-25,FAKE-0257,Example Port 257,403 Calle Ficticia,18.34473,-66.93226,01,Aguadilla,00000,new registration
+inspector_08,9,2025-12-29,FAKE-0258,Example Forensic Lab 258,577 Calle Ficticia,18.14875,-66.69635,07,Ponce,00000,follow-up
+inspector_07,2,2025-10-26,FAKE-0259,Example Imaging Center 259,316 Calle Ficticia,18.05549,-66.70251,07,Ponce,00000,new registration
+inspector_04,5,2025-01-27,FAKE-0260,Example Dental Office 260,598 Calle Ficticia,18.25766,-66.38371,03,Bayamón,00000,follow-up
+inspector_03,7,2025-12-15,FAKE-0261,Example Hospital 261,249 Calle Ficticia,18.25758,-66.35632,03,Bayamón,00000,routine
+inspector_06,8,2025-08-03,FAKE-0262,Example Plant 262,156 Calle Ficticia,18.28117,-66.87106,02,Arecibo,00000,follow-up
+inspector_01,8,2025-12-28,FAKE-0263,Example Plant 263,142 Calle Ficticia,18.18542,-66.17003,04,Caguas,00000,new registration
+inspector_07,9,2025-06-10,FAKE-0264,Example Forensic Lab 264,980 Calle Ficticia,18.15727,-66.30533,04,Caguas,00000,routine
+inspector_05,11,2025-11-09,FAKE-0265,Example Radiotherapy Center 265,496 Calle Ficticia,18.22593,-66.44447,07,Ponce,00000,routine
+inspector_05,5,2025-12-27,FAKE-0266,Example Dental Office 266,213 Calle Ficticia,18.25627,-65.83433,05,Fajardo,00000,new registration
+inspector_05,12,2025-05-28,FAKE-0267,Example Veterinary Clinic 267,125 Calle Ficticia,18.15462,-66.68144,07,Ponce,00000,new registration
+inspector_03,6,2025-05-29,FAKE-0268,Example School 268,44 Calle Ficticia,18.17530,-65.92381,04,Caguas,00000,follow-up
+inspector_05,11,2025-09-03,FAKE-0269,Example Radiotherapy Center 269,220 Calle Ficticia,18.23027,-65.69672,05,Fajardo,00000,routine
+inspector_03,5,2025-02-25,FAKE-0270,Example Dental Office 270,631 Calle Ficticia,18.13947,-66.42558,07,Ponce,00000,new registration
+inspector_04,9,2025-11-23,FAKE-0271,Example Forensic Lab 271,239 Calle Ficticia,18.13001,-66.29620,04,Caguas,00000,routine
+inspector_03,11,2025-01-03,FAKE-0272,Example Radiotherapy Center 272,988 Calle Ficticia,18.15900,-66.53312,07,Ponce,00000,new registration
+inspector_08,8,2025-11-30,FAKE-0273,Example Plant 273,205 Calle Ficticia,18.24053,-65.75636,05,Fajardo,00000,follow-up
+inspector_04,2,2025-10-01,FAKE-0274,Example Imaging Center 274,757 Calle Ficticia,18.26315,-66.01048,04,Caguas,00000,new registration
+inspector_03,7,2025-01-19,FAKE-0275,Example Hospital 275,857 Calle Ficticia,18.06231,-65.99423,04,Caguas,00000,follow-up
+inspector_01,5,2025-01-05,FAKE-0276,Example Dental Office 276,306 Calle Ficticia,18.11148,-66.20120,04,Caguas,00000,new registration
+inspector_08,8,2025-03-10,FAKE-0277,Example Plant 277,872 Calle Ficticia,18.35639,-66.69795,02,Arecibo,00000,new registration
+inspector_08,3,2025-11-28,FAKE-0278,Example Private Office 278,264 Calle Ficticia,18.11363,-66.96482,06,Mayagüez,00000,new registration
+inspector_04,10,2025-03-31,FAKE-0279,Example Port 279,626 Calle Ficticia,18.29308,-66.15108,03,Bayamón,00000,new registration
+inspector_07,2,2025-12-09,FAKE-0280,Example Imaging Center 280,98 Calle Ficticia,18.20000,66.50000,02,Arecibo,00000,routine
+inspector_05,1,2025-07-16,FAKE-0281,Example Clinic 281,242 Calle Ficticia,18.28207,-65.69412,05,Fajardo,00000,follow-up
+inspector_01,12,2025-05-14,FAKE-0282,Example Veterinary Clinic 282,670 Calle Ficticia,18.36483,-66.73766,02,Arecibo,00000,follow-up
+inspector_03,5,2025-07-27,FAKE-0283,Example Dental Office 283,703 Calle Ficticia,18.07050,-66.95813,06,Mayagüez,00000,new registration
+inspector_02,12,2025-11-24,FAKE-0284,Example Veterinary Clinic 284,939 Calle Ficticia,18.34297,-66.17619,03,Bayamón,00000,follow-up
+inspector_03,8,2025-08-21,FAKE-0285,Example Plant 285,766 Calle Ficticia,18.12288,-65.95117,04,Caguas,00000,new registration
+inspector_04,9,2025-05-07,FAKE-0286,Example Forensic Lab 286,697 Calle Ficticia,18.28164,-66.00464,04,Caguas,00000,new registration
+inspector_06,12,2025-02-09,FAKE-0287,Example Veterinary Clinic 287,940 Calle Ficticia,18.07702,-66.56390,07,Ponce,00000,new registration
+inspector_03,4,2025-03-26,FAKE-0288,Example Correctional Unit 288,336 Calle Ficticia,18.32350,-66.01653,04,Caguas,00000,new registration
+inspector_02,8,2025-09-19,FAKE-0289,Example Plant 289,457 Calle Ficticia,18.27450,-66.23970,03,Bayamón,00000,routine
+inspector_08,1,2025-12-11,FAKE-0290,Example Clinic 290,827 Calle Ficticia,18.21937,-66.55184,07,Ponce,00000,follow-up
+inspector_04,12,2025-10-24,FAKE-0291,Example Veterinary Clinic 291,75 Calle Ficticia,18.18066,-66.12026,04,Caguas,00000,routine
+inspector_02,1,2025-08-30,FAKE-0292,Example Clinic 292,33 Calle Ficticia,18.28113,-66.45060,03,Bayamón,00000,follow-up
+inspector_07,12,2025-07-11,FAKE-0293,Example Veterinary Clinic 293,913 Calle Ficticia,18.30376,-66.18101,03,Bayamón,00000,follow-up
+inspector_03,2,2025-12-01,FAKE-0294,Example Imaging Center 294,881 Calle Ficticia,18.35265,-66.64700,02,Arecibo,00000,follow-up
+inspector_04,3,2025-01-02,FAKE-0295,Example Private Office 295,775 Calle Ficticia,18.37764,-66.62833,02,Arecibo,00000,routine
+inspector_07,7,2025-04-28,FAKE-0296,Example Hospital 296,254 Calle Ficticia,18.28019,-65.74180,05,Fajardo,00000,follow-up
+inspector_02,12,2025-01-17,FAKE-0297,Example Veterinary Clinic 297,829 Calle Ficticia,18.14096,-65.97511,04,Caguas,00000,new registration
+inspector_04,1,2025-04-16,FAKE-0298,Example Clinic 298,69 Calle Ficticia,18.30280,-66.03949,04,Caguas,00000,routine
+inspector_04,1,2025-01-23,FAKE-0299,Example Clinic 299,412 Calle Ficticia,18.19733,-66.29357,03,Bayamón,00000,follow-up
+inspector_03,1,2025-09-15,FAKE-0300,Example Clinic 300,297 Calle Ficticia,18.12170,-66.06352,04,Caguas,00000,routine

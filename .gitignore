@@ -6,3 +6,4 @@ outputs/
 ._*
 __pycache__/
 config/public_fields.yaml
+data/

@@ -1,5 +1,6 @@
 """Inspection map dashboard. Run with: streamlit run app.py"""
 import json
+import sys
 from pathlib import Path
 
 import altair as alt
@@ -8,8 +9,11 @@ import pydeck as pdk
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+import pipeline  # noqa: E402
+
 INSPECTIONS = ROOT / "data" / "inspections.geojson"
-REGIONS = ROOT / "data" / "regions.geojson"
+REGIONS = ROOT / "assets" / "regions.geojson"
 
 TITLE = "Puerto Rico Environmental Health Department Equipment Inspections"
 SUBTITLE = "Inspection locations by health region · REDCap → Python ETL → PostGIS"
@@ -26,9 +30,18 @@ def rgb(color, alpha=255):
     return [int(color[i:i + 2], 16) for i in (1, 3, 5)] + [alpha]
 
 
+def sample_points():
+    """Synthetic points, for deployments that do not have the private data file."""
+    types = pipeline.read_yaml(pipeline.TYPES_YAML)
+    sample = pipeline.transform(pipeline.extract(sample=True), types)
+    sample["facility_type"] = sample["facility_type_name"].fillna("Unknown")
+    sample["inspector"] = "Inspector #" + sample["inspector"].str.extract(r"(\d+)")[0].astype(int).astype(str)
+    return sample[["address", "facility_type", "inspection_date", "inspector", "geometry"]].copy()
+
+
 @st.cache_data
-def load_data():
-    points = gpd.read_file(INSPECTIONS, engine="pyogrio")
+def load_data(use_sample):
+    points = sample_points() if use_sample else gpd.read_file(INSPECTIONS, engine="pyogrio")
     towns = gpd.read_file(REGIONS, engine="pyogrio")
     # A point's region is that of the municipality it falls in, or the nearest one for shoreline points.
     joined = gpd.sjoin_nearest(
@@ -49,10 +62,13 @@ def load_data():
 
 
 st.set_page_config(page_title=TITLE, page_icon=":material/map:", layout="wide")
-data, shapes = load_data()
+use_sample = not INSPECTIONS.exists()
+data, shapes = load_data(use_sample)
 
 st.title(TITLE)
 st.caption(SUBTITLE)
+if use_sample:
+    st.warning("Showing synthetic sample data. These are not real inspections.", icon=":material/science:")
 
 shown = data
 for column, label in {"region": "Region", "facility_type": "Facility type", "inspector": "Inspector"}.items():

@@ -42,8 +42,8 @@ Either of two conda environments:
 
 This repository is a small rebuild of the facility inspection pipeline. It contains no original code or
 credentials: it reads secrets and source field names from untracked files, and replaces the web layer with a
-Streamlit and pydeck dashboard. The dashboard shows **real inspection data**, reduced as described below. The
-command line pipeline can still be tried on synthetic data.
+Streamlit and pydeck dashboard. **The repository holds no inspection records.** Without a private data file, the
+dashboard and the pipeline run on synthetic sample data.
 
 | Original | Rebuild |
 |---|---|
@@ -57,9 +57,11 @@ command line pipeline can still be tried on synthetic data.
 
 ## Dashboard data
 
-`data/inspections.geojson` holds real records from a 2024 export of the machine type inspection report,
+The dashboard reads `data/inspections.geojson` if it exists. That file is built from real records, is ignored
+by git and is not part of this repository. It comes from a 2024 export of the machine type inspection report,
 520 points after dropping 3 with bad coordinates. `scripts/prepare_public_data.py` keeps only:
 
+- the coordinates,
 - the address,
 - the facility type,
 - the inspection date,
@@ -67,7 +69,8 @@ command line pipeline can still be tried on synthetic data.
 
 Facility names and all other columns are dropped. The report has no inspector column, so inspectors are
 matched by registry number from the facility inspection export; unmatched rows show `Not recorded`.
-Municipality boundaries and health regions are in `data/regions.geojson`.
+Without the file, the dashboard shows the synthetic sample and says so on the page. Municipality boundaries
+and health regions are in `assets/regions.geojson`.
 
 ## Run the dashboard
 
@@ -90,18 +93,25 @@ python scripts/prepare_public_data.py REPORT.shp --inspectors FACILITY.shp --reg
 python src/pipeline.py --sample    # writes outputs/inspections.gpkg
 ```
 
-The sample has 300 synthetic rows. Ten have missing or bad coordinates on purpose, so 290 are written. To
+The sample, `sample/sample_inspections.csv`, has 300 synthetic rows. Ten have missing or bad coordinates on purpose, so 290 are written. To
 regenerate it, run `python scripts/make_fake_data.py`.
 
 To run against your own REDCap project, copy `.env.example` to `.env` and
 `config/field_map.example.yaml` to `config/field_map.yaml`, fill both in, and run `python src/pipeline.py`.
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+Checks on the real data file are skipped when it is absent.
+
 ## Limitations
 
-- **The dashboard data is real.** Addresses and coordinates identify real facilities, and some addresses may
-  name a person. Do not make this repository or a deployment of it public without authorisation from the
-  owner of the data.
-- **The sample data for the pipeline is synthetic.**
+- **The data in this repository is synthetic.** The real data file identifies real facilities, and some
+  addresses may name a person. Do not commit it or deploy it publicly without authorisation from its owner.
 - **The live REDCap export is untested** in this rebuild.
 - **The PostGIS load is untested** in this rebuild. It runs only when `DATABASE_URL` is set, needs the
   PostGIS extension, and **replaces** the `facility_inspections` table, including with `--sample`.

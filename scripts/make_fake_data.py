@@ -1,10 +1,10 @@
-"""Write data/sample_inspections.csv: 300 made-up inspections, 10 with bad coordinates."""
+"""Write sample/sample_inspections.csv: 300 made-up inspections, 10 with bad coordinates."""
 import csv
 import random
 from datetime import date, timedelta
 from pathlib import Path
 
-OUTPUT = Path(__file__).resolve().parents[1] / "data" / "sample_inspections.csv"
+OUTPUT = Path(__file__).resolve().parents[1] / "sample" / "sample_inspections.csv"
 ROWS = 300
 COLUMNS = [
     "inspector", "facility_type_code", "inspection_date", "registry_number",

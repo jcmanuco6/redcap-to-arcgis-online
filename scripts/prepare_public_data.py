@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FIELDS_YAML = ROOT / "config" / "public_fields.yaml"
 TYPES_YAML = ROOT / "config" / "facility_types.yaml"
 INSPECTIONS = ROOT / "data" / "inspections.geojson"
-REGIONS = ROOT / "data" / "regions.geojson"
+REGIONS = ROOT / "assets" / "regions.geojson"
 NOT_RECORDED = "Not recorded"
 LAT_RANGE = (17.8, 18.6)
 LON_RANGE = (-68.0, -65.2)
@@ -81,8 +81,10 @@ def prepare_inspections(path, other_path):
     valid = lat.between(*LAT_RANGE) & lon.between(*LON_RANGE)
 
     facility_names = text(report[fields["facility_name"]])
-    # Only these four columns are ever written.
+    # Only these columns are ever written.
     out = pd.DataFrame({
+        "lat": lat.round(5),
+        "lon": lon.round(5),
         "address": [
             clean_address(a, n, facility_names)
             for a, n in zip(text(report[fields["address"]]), facility_names)
@@ -114,6 +116,7 @@ def main():
     args = parser.parse_args()
 
     INSPECTIONS.parent.mkdir(exist_ok=True)
+    REGIONS.parent.mkdir(exist_ok=True)
     prepare_inspections(args.shapefile, args.inspectors)
     if args.regions:
         prepare_regions(args.regions)
